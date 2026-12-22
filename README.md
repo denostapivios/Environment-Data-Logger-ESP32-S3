@@ -70,7 +70,7 @@ Environmental_logger_esp32/
 
 ## Апаратна частина та розпіновка (GPIO)
 
-Усі цифрові лінії працюють на логічному рівні **3.3 В** на спільній шині I2C Fast Mode (**400 кГц**). Призначення виводів задається у [`Environmental_logger_esp32/bsp/esp32/include/bsp_config.h`](Environmental_logger_esp32/bsp/esp32/include/bsp_config.h).
+Усі цифрові лінії працюють на логічному рівні **3.3 В** на спільній шині I2C Fast Mode (**400 кГц**). Призначення виводів задається у `bsp/esp32/include/bsp_config.h`.
 
 | Периферія | Інтерфейс | Призначення пінів |
 | :--- | :--- | :--- |
@@ -95,11 +95,11 @@ Environmental_logger_esp32/
 
 ## Друкована плата (KiCad)
 
-Усі вихідні файли кастомної двошарової друкованої плати (`90 × 58 мм`, пройдено **ERC** та **DRC** з `0` помилок) розміщені в каталозі [`kicad/custom_pcb/`](kicad/custom_pcb/):
+Усі вихідні файли кастомної двошарової друкованої плати (`90 × 58 мм`, пройдено **ERC** та **DRC** з `0` помилок) розміщені в каталозі `kicad/custom_pcb/`:
 
-- Схема та плата: [`env_logger_custom_pcb.kicad_pro`](kicad/custom_pcb/env_logger_custom_pcb.kicad_pro), [`env_logger_custom_pcb.kicad_sch`](kicad/custom_pcb/env_logger_custom_pcb.kicad_sch), [`env_logger_custom_pcb.kicad_pcb`](kicad/custom_pcb/env_logger_custom_pcb.kicad_pcb)
-- Список компонентів (BOM): [`kicad/custom_pcb/bom.csv`](kicad/custom_pcb/bom.csv)
-- Принципова схема у форматі PDF: [`kicad/custom_pcb/env_logger_custom_pcb_schematic.pdf`](kicad/custom_pcb/env_logger_custom_pcb_schematic.pdf)
+- Схема та плата: `env_logger_custom_pcb.kicad_pro`, `env_logger_custom_pcb.kicad_sch`, `env_logger_custom_pcb.kicad_pcb`
+- Список компонентів (BOM): `kicad/custom_pcb/bom.csv`
+- Принципова схема у форматі PDF: `kicad/custom_pcb/env_logger_custom_pcb_schematic.pdf`
 
 <details>
 <summary><b>Список компонентів (BOM)</b></summary>
