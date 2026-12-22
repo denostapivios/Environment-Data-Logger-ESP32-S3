@@ -1,0 +1,33 @@
+FILE(GLOB_RECURSE app_sources
+    ${CMAKE_CURRENT_SOURCE_DIR}/*.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/../app/src/*.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/../services/src/*.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/../lib/bme280/src/*.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/../lib/ds3231/src/*.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/../lib/ssd1306/src/*.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/../bsp/esp32/src/*.c
+)
+
+idf_component_register(
+    SRCS
+        ${app_sources}
+    INCLUDE_DIRS
+        "."
+        "../interfaces/include"
+        "../app/include"
+        "../services/include"
+        "../lib/bme280/include"
+        "../lib/ds3231/include"
+        "../lib/ssd1306/include"
+        "../bsp/esp32/include"
+    REQUIRES
+        esp_driver_i2c
+        esp_driver_gptimer
+        esp_driver_uart
+        esp_driver_gpio
+        esp_timer
+        esp_hw_support
+        esp_system
+        freertos
+        spi_flash
+)
